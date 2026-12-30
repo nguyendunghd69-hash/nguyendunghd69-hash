@@ -60,7 +60,7 @@
 </td>
 <td width="50%">
 
-#### 🤖 [BernoFX V2](https://github.com/nguyendunghd1092004-sys/BernoFX-V2)
+#### 🤖 [BernoFX V2](https://github.com/nguyendunghd69-hash/BernoFX-V2)
 **Telegram → MT5 Automated Trading Bot**
 
 🟢 Production — Running 24/7
@@ -77,7 +77,7 @@
 <tr>
 <td width="50%">
 
-#### 📡 [TG2MT5](https://github.com/nguyendunghd1092004-sys/TG2MT5)
+#### 📡 [TG2MT5](https://github.com/nguyendunghd69-hash/TG2MT5)
 **Telegram Signal Copier for MetaTrader 5**
 
 🟢 Production — Multi-Channel Support
@@ -92,7 +92,7 @@
 </td>
 <td width="50%">
 
-#### 📈 [VCapital NT8](https://github.com/nguyendunghd1092004-sys/VCapital-NinjaTrader-8)
+#### 📈 [VCapital NT8](https://github.com/nguyendunghd69-hash/VCapital-NinjaTrader-8)
 **DCA Grid Trading Strategy for NinjaTrader 8**
 
 🟢 Production Ready — $120K+ Backtested
@@ -110,12 +110,29 @@
 
 ---
 
+### 📦 More Projects
+
+| Project | What it is | Tech |
+|---|---|---|
+| 🦕 [Genesis-Sanctuary](https://github.com/nguyendunghd69-hash/Genesis-Sanctuary) | 3D park-building game for Android and Windows | Unity 6, C# |
+| 📘 [TOEIC-Journey](https://github.com/nguyendunghd69-hash/TOEIC-Journey) | 4-skill TOEIC learning web app | Next.js, Prisma, PostgreSQL |
+| 🛡️ [VQuant-SaaS](https://github.com/nguyendunghd69-hash/VQuant-SaaS) | Trading discipline SaaS (team project) | Next.js, Prisma, Python |
+| 🗓️ [Exam-Scheduler-GA](https://github.com/nguyendunghd69-hash/Exam-Scheduler-GA) | Exam timetabling with a genetic algorithm | Python, FastAPI, React |
+| 💍 [Jewelry-Store](https://github.com/nguyendunghd69-hash/Jewelry-Store) | Online jewelry shop with MoMo payment | Laravel, MySQL |
+| 🛒 [Ecommerce-PHP](https://github.com/nguyendunghd69-hash/Ecommerce-PHP) | Custom MVC online stores | PHP, MySQL |
+| 🥇 [GoldScalper-EA](https://github.com/nguyendunghd69-hash/GoldScalper-EA) | Gold scalping Expert Advisor | MQL5 |
+| 🧘 [DisciplineBot](https://github.com/nguyendunghd69-hash/DisciplineBot) | Enforces trading discipline rules | MQL5 |
+| 📊 [MT4-Indicators](https://github.com/nguyendunghd69-hash/MT4-Indicators) | Indicator modifications for clients | MQL4 |
+| 🌿 [Vuon-Duoc-Lieu](https://github.com/nguyendunghd69-hash/Vuon-Duoc-Lieu) | Medicinal herb study game | HTML, JavaScript |
+
+---
+
 ### 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nguyendunghd1092004-sys&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00bfa6&icon_color=00bfa6&text_color=c9d1d9" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com?user=nguyendunghd1092004-sys&theme=tokyonight&hide_border=true&background=0d1117&ring=00bfa6&fire=00bfa6&currStreakLabel=00bfa6" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=nguyendunghd69-hash&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00bfa6&icon_color=00bfa6&text_color=c9d1d9" width="48%" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=nguyendunghd69-hash&theme=tokyonight&hide_border=true&background=0d1117&ring=00bfa6&fire=00bfa6&currStreakLabel=00bfa6" width="48%" />
 
 </div>
 
@@ -127,11 +144,11 @@
 
 *I'm open to freelance projects, collaborations, and consulting on automated trading systems.*
 
-**[🌐 Portfolio](https://www.hellozemtra.com)** • **[💼 GitHub](https://github.com/nguyendunghd1092004-sys)**
+**[🌐 Portfolio](https://www.hellozemtra.com)** • **[💼 GitHub](https://github.com/nguyendunghd69-hash)**
 
 <br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=nguyendunghd1092004-sys&color=00bfa6&style=flat-square&label=Profile+Views)
+![Profile Views](https://komarev.com/ghpvc/?username=nguyendunghd69-hash&color=00bfa6&style=flat-square&label=Profile+Views)
 
 *© 2025–2026 Dũng Nguyễn. All rights reserved.*
 
